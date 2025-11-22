@@ -1,0 +1,6 @@
+.env
+.env.example
+.env.local
+package.json
+node_modules/
+build/
